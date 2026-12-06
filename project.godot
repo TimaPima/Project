@@ -1,0 +1,16 @@
+config_version=5
+
+[application]
+config/name="Лаборатория потоков"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.5", "Mobile")
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=800
+window/stretch/mode="canvas_items"
+
+[rendering]
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+environment/defaults/default_clear_color=Color(0.035, 0.06, 0.076, 1)
