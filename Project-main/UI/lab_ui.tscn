@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://b66h3nth835jg"]
-
-[ext_resource type="Script" uid="uid://te47nemu044j" path="res://UI/lab_ui.gd" id="1_234c3"]
-
-[node name="LabUi" type="CanvasLayer" unique_id=1155891326]
-script = ExtResource("1_234c3")
