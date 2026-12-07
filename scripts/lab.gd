@@ -23,6 +23,8 @@ func _ready() -> void:
 	create_cloud()
 	hardware.name = "Equipment"
 	add_child(hardware)
+	var ui_scene := preload("res://UI/lab_ui.tscn").instantiate()
+	add_child(ui_scene)
 	session.objects_changed.connect(rebuild_hardware)
 	session.object_changed.connect(sync_object)
 	session.source_changed.connect(sync_source)
